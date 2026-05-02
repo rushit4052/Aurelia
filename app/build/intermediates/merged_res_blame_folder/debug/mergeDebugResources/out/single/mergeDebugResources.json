@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_cart_badge.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_cart_badge.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_cart.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_diamond_ring.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_diamond_ring.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_product_image.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_product_image.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_input.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_silver_bangle.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_silver_bangle.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_gold_ring.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_gold_ring.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_gold_chain.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_gold_chain.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_diamond_earring.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_diamond_earring.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_order_history.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_order_history.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_silver_chain.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_silver_chain.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_button_primary.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_signup.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_gold_earring.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_gold_earring.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_splash.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_gradient.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_item_cart.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_gold_bangle.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_gold_bangle.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_diamond_bracelet.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_diamond_bracelet.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_status_badge.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_status_badge.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_bottom_sheet.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_silver_bracelet.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_silver_bracelet.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_checkout.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_checkout.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_item_product.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_login.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_activity_product_detail.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_bg_rounded_card.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/bg_rounded_card.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_item_order.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_diamond_necklace.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_diamond_necklace.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/layout_item_order_product.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/layout/item_order_product.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-debug-4:/drawable_img_silver_ring.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/drawable/img_silver_ring.xml"
+    }
+]

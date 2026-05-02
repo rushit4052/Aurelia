@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Gold Chain -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M40,15 Q60,25 80,15 Q82,20 80,25 Q60,35 40,25 Q38,20 40,15 Z" />
+    <path
+        android:fillColor="#B8960C"
+        android:pathData="M38,25 Q58,35 78,25 Q80,30 78,35 Q58,45 38,35 Q36,30 38,25 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M36,35 Q56,45 76,35 Q78,40 76,45 Q56,55 36,45 Q34,40 36,35 Z" />
+    <path
+        android:fillColor="#B8960C"
+        android:pathData="M34,45 Q54,55 74,45 Q76,50 74,55 Q54,65 34,55 Q32,50 34,45 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M35,55 Q55,65 75,55 Q77,60 75,65 Q55,75 35,65 Q33,60 35,55 Z" />
+    <!-- Pendant -->
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M55,72 L65,72 L63,85 Q60,90 57,85 Z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M52,70 L68,70 L66,75 L54,75 Z" />
+</vector>

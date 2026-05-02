@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Gold Bangle -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M60,20 C32,20 10,42 10,65 C10,88 32,105 60,105 C88,105 110,88 110,65 C110,42 88,20 60,20 Z M60,35 C80,35 95,50 95,65 C95,80 80,92 60,92 C40,92 25,80 25,65 C25,50 40,35 60,35 Z" />
+    <!-- Decorative pattern -->
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M35,35 L40,30 L42,35 L37,37 Z" />
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M78,35 L83,30 L85,35 L80,37 Z" />
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M15,62 L18,57 L22,60 L17,65 Z" />
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M98,62 L103,57 L105,62 L100,65 Z" />
+</vector>

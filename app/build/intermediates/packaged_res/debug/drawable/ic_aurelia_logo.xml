@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Elegant "A" monogram with diamond at apex -->
+    <!-- Left stroke of A -->
+    <path
+        android:pathData="M100,30 L40,160"
+        android:strokeWidth="4"
+        android:strokeColor="#C6A75E"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    <!-- Right stroke of A -->
+    <path
+        android:pathData="M100,30 L160,160"
+        android:strokeWidth="4"
+        android:strokeColor="#C6A75E"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    <!-- Crossbar of A -->
+    <path
+        android:pathData="M62,115 L138,115"
+        android:strokeWidth="3"
+        android:strokeColor="#C6A75E"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    <!-- Diamond gem at apex -->
+    <path
+        android:pathData="M100,18 L108,30 L100,42 L92,30 Z"
+        android:fillColor="#C6A75E"/>
+    <!-- Small decorative serifs at base -->
+    <path
+        android:pathData="M34,160 L46,160"
+        android:strokeWidth="3"
+        android:strokeColor="#C6A75E"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M154,160 L166,160"
+        android:strokeWidth="3"
+        android:strokeColor="#C6A75E"
+        android:strokeLineCap="round"/>
+</vector>

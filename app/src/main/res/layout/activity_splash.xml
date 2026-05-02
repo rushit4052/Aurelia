@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/dark_bg_primary" android:gravity="center" android:orientation="vertical">
+
+    <!-- Logo -->
+    <ImageView android:id="@+id/ivSplashIcon"
+        android:layout_width="120dp" android:layout_height="120dp"
+        android:src="@drawable/ic_aurelia_logo"
+        android:contentDescription="Aurelia"/>
+
+    <!-- Brand Name -->
+    <TextView android:id="@+id/tvSplashTitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="AURELIA"
+        android:textColor="@color/gold_primary"
+        android:textSize="34sp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.25"/>
+
+    <!-- Divider line -->
+    <View android:layout_width="48dp" android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/gold_primary"
+        android:alpha="0.5"/>
+
+    <!-- Tagline -->
+    <TextView android:id="@+id/tvSplashSubtitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Timeless Elegance"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.15"
+        android:textStyle="italic"/>
+
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Silver Toe Ring Set - Ring 1 -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M35,45 C22,45 12,55 12,62 C12,69 22,79 35,79 C48,79 58,69 58,62 C58,55 48,45 35,45 Z M35,52 C44,52 52,57 52,62 C52,67 44,74 35,74 C26,74 18,67 18,62 C18,57 26,52 35,52 Z" />
+    <!-- Ring 2 -->
+    <path
+        android:fillColor="#A8A8A8"
+        android:pathData="M85,45 C72,45 62,55 62,62 C62,69 72,79 85,79 C98,79 108,69 108,62 C108,55 98,45 85,45 Z M85,52 C94,52 102,57 102,62 C102,67 94,74 85,74 C76,74 68,67 68,62 C68,57 76,52 85,52 Z" />
+    <!-- Decorative dots -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M35,43 A2,2 0 1,1 35,47 A2,2 0 1,1 35,43 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M85,43 A2,2 0 1,1 85,47 A2,2 0 1,1 85,43 Z" />
+</vector>

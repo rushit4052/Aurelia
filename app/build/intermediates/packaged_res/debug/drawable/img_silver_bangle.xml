@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Silver Cuff Bangle - open at top -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M35,25 Q10,40 10,65 Q10,90 35,100 Q55,108 75,100 Q100,90 100,65 Q100,40 75,25"
+        android:strokeColor="#A0A0A0"
+        android:strokeWidth="0" />
+    <path
+        android:fillColor="#A8A8A8"
+        android:pathData="M38,30 Q15,43 15,65 Q15,87 38,96 Q55,103 72,96 Q95,87 95,65 Q95,43 72,30"
+        android:strokeColor="#A0A0A0"
+        android:strokeWidth="0" />
+    <!-- Cut out inner part -->
+    <path
+        android:fillColor="#0D0D1A"
+        android:pathData="M42,38 Q22,48 22,65 Q22,82 42,90 Q55,95 68,90 Q88,82 88,65 Q88,48 68,38" />
+    <!-- End caps -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M33,22 A4,4 0 1,1 38,28 A4,4 0 1,1 33,22 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M73,22 A4,4 0 1,1 78,28 A4,4 0 1,1 73,22 Z" />
+    <!-- Engravings -->
+    <path
+        android:fillColor="#D8D8D8"
+        android:pathData="M16,55 L20,55 L20,58 L16,58 Z" />
+    <path
+        android:fillColor="#D8D8D8"
+        android:pathData="M16,68 L20,68 L20,71 L16,71 Z" />
+    <path
+        android:fillColor="#D8D8D8"
+        android:pathData="M90,55 L94,55 L94,58 L90,58 Z" />
+    <path
+        android:fillColor="#D8D8D8"
+        android:pathData="M90,68 L94,68 L94,71 L90,71 Z" />
+</vector>

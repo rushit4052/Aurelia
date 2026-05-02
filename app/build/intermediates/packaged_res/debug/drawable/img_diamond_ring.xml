@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Diamond Ring -->
+    <path
+        android:fillColor="#E8E8E8"
+        android:pathData="M60,30 C42,30 28,44 28,58 C28,72 42,86 60,86 C78,86 92,72 92,58 C92,44 78,30 60,30 Z M60,42 C71,42 80,50 80,58 C80,66 71,74 60,74 C49,74 40,66 40,58 C40,50 49,42 60,42 Z" />
+    <!-- Diamond gem -->
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M60,12 L50,24 L70,24 Z" />
+    <path
+        android:fillColor="#B9F2FF"
+        android:pathData="M50,24 L55,32 L60,24 Z" />
+    <path
+        android:fillColor="#A0D8EF"
+        android:pathData="M60,24 L65,32 L70,24 Z" />
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M55,32 L60,24 L65,32 L60,36 Z" />
+    <!-- Ring shimmer -->
+    <path
+        android:fillColor="#F0F0F0"
+        android:pathData="M45,35 L48,38 L45,40 Z" />
+</vector>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp" app:cardBackgroundColor="@color/dark_bg_card"
+    app:cardCornerRadius="14dp" app:cardElevation="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <TextView android:id="@+id/tvAdminOrderId" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="@color/text_primary" android:textSize="15sp"
+                android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/tvAdminOrderStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="12sp" android:fontFamily="sans-serif-medium"
+                android:background="@drawable/bg_status_badge" android:paddingStart="10dp" android:paddingEnd="10dp"
+                android:paddingTop="3dp" android:paddingBottom="3dp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvAdminOrderDate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center_vertical">
+            <TextView android:id="@+id/tvAdminOrderTotal" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="@color/text_primary" android:textSize="16sp"
+                android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/tvAdminOrderItems" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary" android:textSize="12sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvAdminOrderAddress" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/text_hint" android:textSize="12sp" android:layout_marginTop="4dp" android:maxLines="1"
+            android:ellipsize="end"/>
+        <!-- Actions -->
+        <LinearLayout android:id="@+id/llAdminOrderActions" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:orientation="horizontal" android:gravity="end">
+            <TextView android:id="@+id/tvMarkDelivered" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="✓ Delivered" android:textColor="@color/status_in_stock" android:textSize="13sp"
+                android:fontFamily="sans-serif-medium" android:padding="8dp"
+                android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/tvMarkCancelled" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="✕ Cancel" android:textColor="@color/accent_red" android:textSize="13sp"
+                android:fontFamily="sans-serif-medium" android:padding="8dp" android:layout_marginStart="8dp"
+                android:clickable="true" android:focusable="true"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

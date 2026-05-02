@@ -1,0 +1,418 @@
+[
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_admin_orders.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_admin_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_earring_product.png.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\earring_product.png"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_category_pill.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_category_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_earring_2.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_earring_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_diamond_ring.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_diamond_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_fragment_cart.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_silver_ring.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_silver_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_order_history.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_order_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_silver_bracelet.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_silver_bracelet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_ring_2.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_ring_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_earring_1.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_earring_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_chain_2.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_chain_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\anim_fade_out.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\anim\\fade_out.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_heart_outline.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_heart_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_status_badge.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_status_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bottom_nav_selector.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bottom_nav_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_silver_bangle.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_silver_bangle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_admin_product.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_admin_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_product_image.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_product_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_rounded_card.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_rounded_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_order_product.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_order_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_bracelet_1.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_bracelet_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_sort.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_sort.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_wishlist.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_wishlist.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_category_pill.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_category_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ring_product.png.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ring_product.png"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_gold_earring.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_gold_earring.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_admin_user.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_admin_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_nav_cart.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_nav_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_banner.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_order.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_cart_badge.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_cart_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_product_detail.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_about.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_admin_dashboard.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_gold_ring.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_gold_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_gradient.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\anim_scale_bounce.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\anim\\scale_bounce.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_aurelia_logo.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_aurelia_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_chain_1.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_chain_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_remove.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_remove.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_nav_orders.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_nav_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_order_confirmation.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_order_confirmation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_diamond_earring.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_diamond_earring.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_admin_products.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_admin_products.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_admin_order.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_admin_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_quantity_btn.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_quantity_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_pendant_1.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_pendant_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_nav_categories.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_nav_categories.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_orders.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_chain_product.png.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\chain_product.png"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_aurelia_small.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_aurelia_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_diamond_necklace.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_diamond_necklace.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bracelet_product.png.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bracelet_product.png"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_necklace_1.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_necklace_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_nav_home.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_nav_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_silver_chain.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_silver_chain.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_gold_bangle.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_gold_bangle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_heart_filled.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_heart_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_pendant_2.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_pendant_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_ring_1.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_ring_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_checkout.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_diamond_bracelet.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_diamond_bracelet.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_nav_profile.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_nav_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_necklace_product.png.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\necklace_product.png"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_admin_add_edit_product.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_admin_add_edit_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_admin_users.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_admin_users.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "com.jewelryshop.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.jewelryshop.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_fragment_categories.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\fragment_categories.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_gold_chain.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_gold_chain.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_pendant_product.png.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\pendant_product.png"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_necklace_2.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_necklace_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\layout_fragment_orders.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\layout\\fragment_orders.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_img_bracelet_2.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\img_bracelet_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-merged_res-4:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\Rushit patel\\.gradle\\daemon\\8.5\\com.jewelryshop.app-main-6:\\drawable\\bg_avatar.xml"
+    }
+]

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Diamond Stud Earrings -->
+    <!-- Left earring post -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M39,30 L41,30 L41,45 L39,45 Z" />
+    <!-- Left diamond -->
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M40,45 L32,55 L48,55 Z" />
+    <path
+        android:fillColor="#B9F2FF"
+        android:pathData="M32,55 L36,65 L40,55 Z" />
+    <path
+        android:fillColor="#A0D8EF"
+        android:pathData="M40,55 L44,65 L48,55 Z" />
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M36,65 L40,55 L44,65 L40,72 Z" />
+    <!-- Right earring post -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M79,30 L81,30 L81,45 L79,45 Z" />
+    <!-- Right diamond -->
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M80,45 L72,55 L88,55 Z" />
+    <path
+        android:fillColor="#B9F2FF"
+        android:pathData="M72,55 L76,65 L80,55 Z" />
+    <path
+        android:fillColor="#A0D8EF"
+        android:pathData="M80,55 L84,65 L88,55 Z" />
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M76,65 L80,55 L84,65 L80,72 Z" />
+    <!-- Sparkle -->
+    <path android:fillColor="#FFFFFF" android:pathData="M40,48 L42,50 L40,52 L38,50 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M80,48 L82,50 L80,52 L78,50 Z" />
+</vector>

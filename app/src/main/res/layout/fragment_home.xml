@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/dark_bg_primary" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingBottom="16dp">
+
+        <!-- Header -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:padding="20dp">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp"
+                android:src="@drawable/ic_aurelia_small" android:layout_marginEnd="10dp"
+                android:contentDescription="Aurelia"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="AURELIA" android:textColor="@color/gold_primary"
+                    android:textSize="20sp" android:fontFamily="serif" android:letterSpacing="0.2"/>
+                <TextView android:id="@+id/tvGreeting" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginTop="1dp"
+                    android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Search -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginStart="20dp" android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_input" android:gravity="center_vertical"
+            android:paddingStart="14dp" android:paddingEnd="14dp">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                android:src="@drawable/ic_search" android:tint="@color/text_hint" android:contentDescription="Search"/>
+            <EditText android:id="@+id/etHomeSearch" android:layout_width="match_parent"
+                android:layout_height="match_parent" android:layout_marginStart="10dp"
+                android:background="@android:color/transparent" android:hint="Search collections…"
+                android:inputType="text" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint" android:textSize="14sp"/>
+        </LinearLayout>
+
+        <!-- Banner -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginTop="20dp"
+            android:background="@drawable/bg_banner" android:orientation="vertical" android:padding="24dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="EXCLUSIVE COLLECTION" android:textColor="#FFFFFF"
+                android:textSize="11sp" android:fontFamily="sans-serif-medium" android:letterSpacing="0.15"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:text="Discover Timeless\nElegance"
+                android:textColor="#FFFFFF" android:textSize="22sp" android:fontFamily="sans-serif-medium"
+                android:lineSpacingMultiplier="1.2"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="Handcrafted fine jewelry for every occasion"
+                android:textColor="#E0D5C0" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <!-- Categories -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingStart="20dp" android:paddingEnd="20dp" android:text="Categories"
+                android:textColor="@color/text_primary" android:textSize="18sp" android:fontFamily="sans-serif-medium"/>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:scrollbars="none" android:clipToPadding="false"
+                android:paddingStart="20dp" android:paddingEnd="20dp">
+                <LinearLayout android:id="@+id/llCategories" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:orientation="horizontal"/>
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <!-- New Arrivals -->
+        <LinearLayout android:id="@+id/llNewArrivalsSection" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:orientation="vertical" android:visibility="gone">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingStart="20dp" android:paddingEnd="20dp" android:text="New Arrivals"
+                android:textColor="@color/text_primary" android:textSize="18sp" android:fontFamily="sans-serif-medium"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvNewArrivals"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:clipToPadding="false"
+                android:paddingStart="12dp" android:paddingEnd="12dp" android:nestedScrollingEnabled="false"/>
+        </LinearLayout>
+
+        <!-- Best Sellers -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:gravity="center_vertical"
+            android:paddingStart="20dp" android:paddingEnd="20dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Best Sellers"
+                android:textColor="@color/text_primary" android:textSize="18sp" android:fontFamily="sans-serif-medium"/>
+            <ImageView android:id="@+id/ivSort" android:layout_width="32dp" android:layout_height="32dp"
+                android:padding="4dp" android:layout_marginEnd="10dp" android:src="@drawable/ic_sort"
+                android:tint="@color/text_secondary" android:clickable="true" android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless" android:contentDescription="Sort"/>
+            <TextView android:id="@+id/tvSeeAll" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="See All"
+                android:textColor="@color/gold_primary" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvHomeProducts"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:clipToPadding="false" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:nestedScrollingEnabled="false"/>
+            <LinearLayout android:id="@+id/llHomeEmpty" android:layout_width="match_parent"
+                android:layout_height="200dp" android:gravity="center" android:orientation="vertical"
+                android:visibility="gone">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🔍" android:textSize="40sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="No pieces found"
+                    android:textColor="@color/text_secondary" android:textSize="14sp"/>
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Recently Viewed -->
+        <LinearLayout android:id="@+id/llRecentlyViewedSection" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:orientation="vertical" android:visibility="gone">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingStart="20dp" android:paddingEnd="20dp" android:text="Recently Viewed"
+                android:textColor="@color/text_primary" android:textSize="18sp" android:fontFamily="sans-serif-medium"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvRecentlyViewed"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:clipToPadding="false"
+                android:paddingStart="12dp" android:paddingEnd="12dp" android:nestedScrollingEnabled="false"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors — Aurelia -->
+    <color name="gold_primary">#C6A75E</color>
+    <color name="gold_dark">#A8893A</color>
+    <color name="gold_light">#E8D5A0</color>
+    <color name="gold_muted">#D4BE7E</color>
+    <color name="gold_surface">#FBF5E6</color>
+
+    <!-- Light Theme Backgrounds -->
+    <color name="dark_bg_primary">#FAF9F6</color>
+    <color name="dark_bg_secondary">#F3F0EB</color>
+    <color name="dark_bg_card">#FFFFFF</color>
+    <color name="dark_bg_surface">#F7F4EF</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="nav_bar_bg">#FFFFFF</color>
+
+    <!-- Category Colors (unified gold accent) -->
+    <color name="category_gold">#C6A75E</color>
+    <color name="category_silver">#8B7355</color>
+    <color name="category_diamond">#C6A75E</color>
+    <color name="category_gold_bg">#FBF5E6</color>
+    <color name="category_silver_bg">#F3F0EB</color>
+    <color name="category_diamond_bg">#FBF5E6</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_on_gold">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_in_stock">#16A34A</color>
+    <color name="status_low_stock">#D97706</color>
+    <color name="status_out_of_stock">#DC2626</color>
+    <color name="status_placed">#2563EB</color>
+    <color name="status_placed_bg">#EFF6FF</color>
+
+    <!-- Accent & UI -->
+    <color name="accent_red">#DC2626</color>
+    <color name="divider">#E5E1DB</color>
+    <color name="input_bg">#F3F0EB</color>
+    <color name="ripple_gold">#30C6A75E</color>
+    <color name="overlay_dark">#40000000</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#FAF9F6</color>
+    <color name="gradient_center">#F7F4EF</color>
+    <color name="gradient_end">#F3F0EB</color>
+    <color name="banner_start">#C6A75E</color>
+    <color name="banner_end">#A8893A</color>
+
+    <!-- Splash -->
+    <color name="splash_bg">#FAF9F6</color>
+
+    <!-- Bottom Nav -->
+    <color name="nav_active">#C6A75E</color>
+    <color name="nav_inactive">#9CA3AF</color>
+
+    <!-- Standard Material overrides -->
+    <color name="colorPrimary">@color/gold_primary</color>
+    <color name="colorPrimaryDark">@color/gold_dark</color>
+    <color name="colorAccent">@color/gold_primary</color>
+</resources>

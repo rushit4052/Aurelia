@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp" app:cardBackgroundColor="@color/dark_bg_card"
+    app:cardCornerRadius="14dp" app:cardElevation="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+        <ImageView android:id="@+id/ivAdminProdImg" android:layout_width="50dp" android:layout_height="50dp"
+            android:scaleType="centerInside" android:background="@drawable/bg_product_image" android:padding="8dp"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:id="@+id/tvAdminProdName" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_primary" android:textSize="14sp" android:maxLines="1" android:ellipsize="end"/>
+            <TextView android:id="@+id/tvAdminProdCat" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/gold_primary" android:textSize="11sp" android:layout_marginTop="2dp"/>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="2dp">
+                <TextView android:id="@+id/tvAdminProdPrice" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="  •  " android:textColor="@color/text_hint" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvAdminProdStock" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/tvAdminProdEdit" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Edit" android:textColor="@color/gold_primary" android:textSize="13sp"
+            android:fontFamily="sans-serif-medium" android:padding="8dp"
+            android:clickable="true" android:focusable="true"/>
+        <TextView android:id="@+id/tvAdminProdDelete" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Delete" android:textColor="@color/accent_red" android:textSize="13sp"
+            android:fontFamily="sans-serif-medium" android:padding="8dp"
+            android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

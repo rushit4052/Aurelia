@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Gold Ring -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M60,25 C38,25 20,43 20,60 C20,77 38,95 60,95 C82,95 100,77 100,60 C100,43 82,25 60,25 Z M60,40 C73,40 85,50 85,60 C85,70 73,80 60,80 C47,80 35,70 35,60 C35,50 47,40 60,40 Z" />
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M60,20 L65,30 L60,25 L55,30 Z" />
+    <!-- Diamond on top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,18 L55,26 L60,22 L65,26 Z" />
+    <path
+        android:fillColor="#E8E8E8"
+        android:pathData="M60,22 L65,26 L60,30 L55,26 Z" />
+</vector>

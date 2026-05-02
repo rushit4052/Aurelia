@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Diamond Necklace -->
+    <!-- Chain -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M20,10 Q60,5 100,10 Q105,15 100,18 Q60,12 20,18 Q15,15 20,10 Z" />
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M18,18 Q15,22 18,30 Q20,40 25,48 L28,46 Q22,38 20,28 Q18,22 20,18 Z" />
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M100,18 Q103,22 100,30 Q98,40 93,48 L90,46 Q96,38 98,28 Q100,22 100,18 Z" />
+    <!-- V chain to pendant -->
+    <path
+        android:fillColor="#D0D0D0"
+        android:pathData="M25,48 L60,68 L28,48 Z" />
+    <path
+        android:fillColor="#D0D0D0"
+        android:pathData="M93,48 L60,68 L90,48 Z" />
+    <!-- Center diamond pendant -->
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M60,65 L48,78 L72,78 Z" />
+    <path
+        android:fillColor="#B9F2FF"
+        android:pathData="M48,78 L53,92 L60,78 Z" />
+    <path
+        android:fillColor="#A0D8EF"
+        android:pathData="M60,78 L67,92 L72,78 Z" />
+    <path
+        android:fillColor="#89CFF0"
+        android:pathData="M53,92 L60,78 L67,92 L60,100 Z" />
+    <!-- Small side diamonds -->
+    <path android:fillColor="#B9F2FF" android:pathData="M40,58 L38,62 L42,62 Z" />
+    <path android:fillColor="#B9F2FF" android:pathData="M80,58 L78,62 L82,62 Z" />
+    <!-- Sparkle -->
+    <path android:fillColor="#FFFFFF" android:pathData="M60,70 L62,73 L60,76 L58,73 Z" />
+</vector>

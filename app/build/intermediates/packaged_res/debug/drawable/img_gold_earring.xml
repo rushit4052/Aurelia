@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Gold Earring - Left -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M40,20 L40,30 Q40,50 30,60 Q25,65 30,70 L35,68 Q28,63 32,58 Q42,48 42,30 L42,20 Z" />
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M28,65 Q30,75 35,70 Q33,73 28,65 Z" />
+    <!-- Teardrop gem left -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M32,72 Q35,80 30,85 Q25,80 28,72 Z" />
+    <!-- Gold Earring - Right -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M80,20 L80,30 Q80,50 90,60 Q95,65 90,70 L85,68 Q92,63 88,58 Q78,48 78,30 L78,20 Z" />
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M92,65 Q90,75 85,70 Q87,73 92,65 Z" />
+    <!-- Teardrop gem right -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M88,72 Q85,80 90,85 Q95,80 92,72 Z" />
+</vector>
